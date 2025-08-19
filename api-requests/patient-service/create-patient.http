@@ -1,0 +1,13 @@
+### Create a new patient entity
+POST http://localhost:4000/patients
+Content-Type: application/json
+
+{
+  "name": "rahul gupta",
+  "email": "rahul1@gmail.com",
+  "address": "rk nagar dhanbad",
+  "dateOfBirth": "2004-01-09",
+  "registeredDate": "2025-08-12"
+}
+
+###

@@ -1,0 +1,11 @@
+### UPDATING
+POST http://localhost:4000/123e4567-e89b-12d3-a456-426614174001
+Content-Type: application/json
+
+{
+  "name": "rahul AP gupta",
+  "address": "rk nagar dhanbad",
+  "dateOfBirth": "2004-01-09"
+}
+
+###
